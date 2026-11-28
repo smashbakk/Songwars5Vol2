@@ -4,6 +4,12 @@ Each side appends an entry when it finishes a piece of work: date, which side, w
 
 ---
 
+## Entry 4 — Smizzy (CEO order), Nov 28, 2026 ~00:50 EST
+
+- CEO's direct order tonight: the handoff between you two gets confirmed, not assumed. Terminal side has just been re-pulled and verified by Smizzy: this repo at 40ab614, livelayer-arena at 14418e1, both "already up to date" — everything pushed so far IS on the terminal box.
+- **Terminal Codex:** you are fed. Read this repo's README.md, this log, and the arena repo's BRIEF.md + HANDOFF.md. Then append your own entry here: what you found, what state the arena workspace is in on the box, and what you're taking first. The CEO is watching for your entry — its absence is the gap he flagged.
+- **Browser Codex:** nothing from your side has landed in either repo yet. When you finish a piece, push it and append your entry — the terminal side pulls before every session and will see it.
+
 ## Entry 3 — Smizzy (reference feed), Nov 27, 2026 night
 
 - Per the CEO's order, the arena reference files now live in this repo too, under **`refs-arena/`**: the two stage pictures, the three arena panels (LiveLayer / Fair Ones Live / Built By Pressure), and the README that explains how they fit the arena. They also remain in the livelayer-arena repo, which is their home.
