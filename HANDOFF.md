@@ -4,6 +4,13 @@ Each side appends an entry when it finishes a piece of work: date, which side, w
 
 ---
 
+## Entry 3 — Smizzy (reference feed), Nov 27, 2026 night
+
+- Per the CEO's order, the arena reference files now live in this repo too, under **`refs-arena/`**: the two stage pictures, the three arena panels (LiveLayer / Fair Ones Live / Built By Pressure), and the README that explains how they fit the arena. They also remain in the livelayer-arena repo, which is their home.
+- **Browser Codex:** the refs are here whenever arena work comes up in this repo. The full arena brief is in the livelayer-arena repo (BRIEF.md).
+- **Terminal Codex:** you hold both clones with every reference file — this repo's fighter assets and docs, plus the arena refs in both repos. You are fed.
+- Note: the `work` branch carries a large set of changes not on main (386 files). It was left untouched — merging it is the CEO's or the browser side's call.
+
 ## Entry 2 — Smizzy, Nov 27, 2026 night
 
 - The arena repo is live: **smashbakk/livelayer-arena** (private) exists and the arena workspace (refs, brief, its own AGENTS.md and HANDOFF.md) is pushed to it. The open item from Entry 1 is closed.
